@@ -1,0 +1,8 @@
+# Hanya untuk fit ulang model (Colab/lokal). Dashboard TIDAK butuh ini.
+pymc-marketing
+pymc
+arviz
+numpy
+pandas
+matplotlib
+jupyter
