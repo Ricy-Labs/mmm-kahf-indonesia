@@ -95,7 +95,7 @@ Jadi pertanyaan utamanya bukan "kenapa semua channel meleset", tapi
 
 | Hipotesis | Status | Bukti |
 |---|---|---|
-| H1. Model tanpa tren menyerap kenaikan penjualan ke channel | **Didukung** | MAE share turun 3,8 ke 2,3 poin; marketplace +4,2 ke +0,7; TikTok -3,1 ke -0,3 |
+| H1. Model tanpa tren menyerap kenaikan penjualan ke channel | **Didukung** | MAE share turun 3,7 ke 2,3 poin; marketplace +4,2 ke +0,7; TikTok -3,1 ke -0,3 |
 | H2. Struktur aditif vs multiplikatif menyebabkan gap total | **Ditolak** | Gap ±10 poin muncul juga di data aditif; pengali musim hanya menggeser total sekitar 2-3 poin |
 | H3. Efek channel yang rata (always-on) terserap intercept | **Konsisten, belum diuji** | Intercept model ±64% dari sales vs baseline benar ±55%; efek Instagram dan influencer variasinya kecil |
 | H4. Instagram dan offline sulit diidentifikasi (data sedikit) | **Didukung** | Posterior lebar (Instagram), hanya ±12 hari event (offline), interval offline meleset |
