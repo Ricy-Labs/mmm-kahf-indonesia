@@ -1,6 +1,8 @@
 # mmm-kahf-indonesia
 Marketing Mix Modeling untuk brand skincare pria (Kahf) di konteks Indonesia. Data simulasi, model Bayesian, dashboard Streamlit.
 
+**Demo live:** https://mmm-kahf-indonesia.streamlit.app
+
 
 
 ## Sumber Data & Asumsi
@@ -67,7 +69,7 @@ app/app.py (Streamlit) ◄──────┘   dashboard HANYA membaca CSV/JS
 | `docs/` | Asumsi simulasi, error analysis |
 
 **Kenapa dashboard tidak fit ulang model?** Sampling MCMC butuh sekitar 5 menit di mesin biasa dan terlalu berat untuk CPU gratis. Hosting gratis
-Hugging Face Spaces tidak cocok untuk itu, jadi model di-fit sekali di Colab/lokal, hasilnya disimpan sebagai CSV,
+tidak cocok untuk itu, jadi model di-fit sekali di Colab/lokal, hasilnya disimpan sebagai CSV,
 dan dashboard hanya menampilkannya.
 
 ### Menjalankan dashboard
@@ -87,6 +89,7 @@ python -m scripts.build_tables
 
 Fit model final butuh sekitar 5 menit (2 chain, 1000 draws). Hasilnya menimpa file di `results/`.
 
-### Deploy ke Hugging Face Spaces
+### Deploy
 
-Lihat `docs/deploy_hf_spaces.md` atau jalankan `bash scripts/deploy_space.sh <username>/<nama-space>`.
+Dashboard di-host gratis di Streamlit Community Cloud, langsung dari repo ini (branch `main`, file `app/app.py`).
+Langkah lengkapnya ada di `docs/deploy_streamlit_cloud.md`.
